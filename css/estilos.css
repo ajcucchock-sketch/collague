@@ -1,0 +1,91 @@
+
+body{
+    background: linear-gradient(rgb(148, 209, 255));
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+
+
+h1{
+    width: 100%;
+    height: 30px;
+    background-color: aqua;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+
+.contenedor-aside{
+    width: 100%;
+    display: grid;
+    grid-auto-rows: 200px;
+    gap: 15px;
+    row-gap: 180px;
+    margin-top: 100px;
+}
+
+@media(min-width:390px){
+    .contenedor-aside{
+        display: grid;
+        margin-left: -45px;
+        grid-template-columns: repeat(1, 1fr) ;
+    }
+}
+@media(min-width:768px){
+    .contenedor-aside{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) ;
+    
+        .aside-imagen1{
+        transform: rotate(-15deg);
+        transition: all 0.5s ease;
+        }
+        .aside-imagen1:hover{
+        transform: rotate(0deg);
+        transition: all 0.5s ease;
+    }
+}
+.contenedor-aside .aside-imagen{
+    transform: rotate(15deg);
+    transition: all 0.5s ease;
+}
+.contenedor-aside .aside-imagen:hover{
+    transform: rotate(0deg);
+    transition: all 0.5s ease;
+}
+}
+@media(min-width:1200px){
+    .contenedor-aside{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr) ;
+
+        .aside-imagen1{
+        transform: rotate(-15deg);
+        transition: all 0.5s ease;
+        }
+        .aside-imagen1:hover{
+        transform: rotate(0deg);
+        transition: all 0.5s ease;
+    }
+    }
+    
+}
+img{
+    width: 50%;
+    height: 100%;
+    margin: 10px 120px;
+    outline: 10px solid white;
+    border: 10px solid white;
+    box-shadow: 0px 0px 0px 10px rgba(0, 0, 0, 0.671);
+}
+.contenedor-aside .aside-imagen1{
+    transform: rotate(-15deg);
+    transition: all 0.5s ease;
+}
+.contenedor-aside .aside-imagen{
+    transform: rotate(15deg);
+    transition: all 0.5s ease;
+}
